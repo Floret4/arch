@@ -36,6 +36,12 @@
             </dependency>
             <!-- конец общих модулей -->
 
+            <dependency>
+                <groupId>org.axonframework</groupId>
+                <artifactId>axon-spring-boot-starter</artifactId>
+                <version>4.9.1</version>
+            </dependency>
+
             <!-- MapStruct для маппинга Entity -> DTO -->
             <dependency>
                 <groupId>org.mapstruct</groupId>
